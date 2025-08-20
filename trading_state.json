@@ -1,0 +1,59 @@
+{
+  "history": [],
+  "trades": [],
+  "market": {
+    "signal": "hold"
+  },
+  "risk": {},
+  "equity": 1000.0,
+  "loss_streak": 0,
+  "locked_margin": 0.0,
+  "ai_log": [],
+  "config": {
+    "rules": {
+      "rsi": {
+        "period": 14,
+        "low": 30,
+        "high": 70,
+        "weight": 1.0
+      },
+      "macd": {
+        "fast": 12,
+        "slow": 26,
+        "signal": 9,
+        "weight": 1.0
+      },
+      "vwap": {
+        "weight": 0.75
+      },
+      "ichimoku_kijun": {
+        "period": 26,
+        "weight": 0.75
+      },
+      "bollinger": {
+        "period": 20,
+        "n_std": 2.0,
+        "extreme_pct": 0.1,
+        "weight": 0.75
+      },
+      "patterns": {
+        "weight": 1.0
+      },
+      "fib": {
+        "lookback": 100,
+        "long_level": 0.618,
+        "short_level": 0.382,
+        "weight": 0.5
+      },
+      "breakout": {
+        "lookback": 20,
+        "weight": 1.25
+      }
+    },
+    "ensemble_threshold": 0.55,
+    "use_trend_factor": true,
+    "adx_period": 14,
+    "atr_period": 14
+  },
+  "config_history": []
+}
